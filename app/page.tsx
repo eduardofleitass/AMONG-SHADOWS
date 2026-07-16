@@ -209,7 +209,7 @@ export default function Home() {
 
       <footer>
         <p>Un juego sobre lo que no siempre se puede decir.</p>
-        <span>© Concepto en desarrollo · Entre Sombras</span>
+        <span>© Concepto en desarrollo · Among Shadows</span>
       </footer>
     </main>
   );
