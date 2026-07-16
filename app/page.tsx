@@ -52,7 +52,7 @@ export default function Home() {
           <p className="eyebrow">Videojuego 2D · En desarrollo</p>
           <h1>
             Cuando el mundo se apaga,
-            <span> empieza el verdadero viaje.</span>
+            <span> empieza el verdadero viaje entre sombras.</span>
           </h1>
           <p className="hero-description">
             Una aventura narrativa de pixel art sobre un niño que debe atravesar
@@ -74,7 +74,7 @@ export default function Home() {
           </div>
         </div>
 
-        <div
+        {/* <div
           className="pixel-scene"
           role="img"
           aria-label="Un niño observa un bosque oscuro bajo una luna pálida"
@@ -89,7 +89,14 @@ export default function Home() {
           <div className="child"><span /></div>
           <div className="ground" />
           <div className="scene-label">El otro lado</div>
-        </div>
+        </div> */}
+        <div className="pixel-scene">
+  <img
+    className="alternate-world-image"
+    src="/alterno.png"
+    aria-label="El protagonista caminando por el mundo alterno"
+  />
+</div>
       </section>
 
       <section className="story section-shell" id="historia">
@@ -115,8 +122,7 @@ export default function Home() {
 
           <blockquote>
             <span aria-hidden="true">“</span>
-            Hay lugares a los que nadie quiere volver. Él tendrá que cruzarlos
-            para poder salir.
+            Hay lugares a los que nadie quiere volver.<span aria-hidden="true">”</span>
           </blockquote>
         </div>
       </section>
